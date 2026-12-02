@@ -95,13 +95,6 @@
   "BarcodeFormatSpecificationOptions": [
     {
       "Name": "bfs_gs1_ai",
-      "BarcodeFormatIds": [
-        "BF_GS1_DATABAR",
-        "BF_CODE_128",
-        "BF_GS1_COMPOSITE",
-        "BF_DATAMATRIX",
-        "BF_QR_CODE"
-      ],
       "IncludeTrailingCheckDigit": 0,
       "IncludeImpliedAI01": 1
     }

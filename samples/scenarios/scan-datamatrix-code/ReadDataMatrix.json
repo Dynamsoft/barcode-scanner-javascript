@@ -37,9 +37,6 @@
   ],
   "BarcodeFormatSpecificationOptions": [
     {
-      "BarcodeFormatIds": [
-        "BF_DATAMATRIX"
-      ],
 			"EnableDataMatrixECC000-140" : 1,
 			"DataMatrixSizeOptions" : 
 			[

@@ -87,7 +87,7 @@
         scanBtn.style.display = "none";
         decodeBtn.style.display = "inline-block";
 
-        const target = [...e.currentTarget.classList].find(c => c.startsWith("open-"))?.split("-")[1];
+        const target = [...e.currentTarget.classList].find(c => c.startsWith("open-") && c !== "open-btn")?.split("-")[1];
         if (!target) return;
         const targetInput = document.querySelector(`.${target} input`);
         if (!targetInput) return;
