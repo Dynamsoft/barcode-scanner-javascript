@@ -106,7 +106,7 @@ The example uses jsDelivr CDN. For other options, see [Appendix: Installation Op
 
 ### Step 2: Initializing the Barcode Scanner
 
-Create a `BarcodeScanner` instance with a [`BarcodeScannerConfig`](https://www.dynamsoft.com/barcode-reader/docs/web/programming/javascript/api-reference/barcode-scanner.html#barcodescannerconfig). This example uses three key properties—see the API reference for all available options:
+Create a `BarcodeScanner` instance with a [`BarcodeScannerConfig`](barcode-scanner-api-reference.md#barcodescannerconfig). This example uses three key properties—see the API reference for all available options:
 
 ```js
 // Use your 30-day free trial license if you already have one, or obtain one at: https://www.dynamsoft.com/customer/license/trialLicense?product=dbr&package=js

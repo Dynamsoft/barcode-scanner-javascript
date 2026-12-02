@@ -19,7 +19,7 @@ Open `dist/index.html` in your browser.
 
 ## 📌 Customization
 
-Please check the official [documentation](https://dynamsoft.com/barcode-reader/docs/web/programming/javascript/user-guide/barcode-scanner-customization.html).
+Please check the official [documentation](https://github.com/Dynamsoft/barcode-scanner-javascript/blob/main/docs/barcode-scanner-customization.md).
 
 ## 📄 Support
 

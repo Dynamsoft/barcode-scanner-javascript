@@ -66,7 +66,7 @@
 
       scanBtn.addEventListener("click", (e) => {
         if (barcodeScanner) return;
-        // Configuration object for initializing the BarcodeScanner instance. Refer to https://www.dynamsoft.com/barcode-reader/docs/web/programming/javascript/api-reference/barcode-scanner.html#barcodescannerconfig
+        // Configuration object for initializing the BarcodeScanner instance. Refer to https://github.com/Dynamsoft/barcode-scanner-javascript/blob/main/docs/barcode-scanner-api-reference.md#barcodescannerconfig
         let config = {
           license: "DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9", // Replace with your Dynamsoft license key
           container: barcodeScannerView, // Specify where to render the scanner UI
