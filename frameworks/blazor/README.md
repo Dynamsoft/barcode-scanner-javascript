@@ -10,7 +10,7 @@ This sample demonstrates how to use the `BarcodeScanner` API from the [Dynamsoft
 
 ## 📌 Customization
 
-Please refer check the official [documentation](https://dynamsoft.com/barcode-reader/docs/web/programming/javascript/user-guide/barcode-scanner-customization.html).
+Please refer check the official [documentation](https://github.com/Dynamsoft/barcode-scanner-javascript/blob/main/docs/barcode-scanner-customization.md).
 
 ## 📄 Support
 

@@ -73,7 +73,7 @@ That's it! The SDK handles:
 
 ## API Reference
 
-- [BarcodeScanner API Reference](https://www.dynamsoft.com/barcode-reader/docs/web/programming/javascript/api-reference/barcode-scanner.html)
+- [BarcodeScanner API Reference](https://github.com/Dynamsoft/barcode-scanner-javascript/blob/main/docs/barcode-scanner-api-reference.md)
 - [BarcodeScanner User Guide](https://www.dynamsoft.com/barcode-reader/docs/web/programming/javascript/user-guide/index.html)
 
 ## When to Use RTU vs Foundational API
