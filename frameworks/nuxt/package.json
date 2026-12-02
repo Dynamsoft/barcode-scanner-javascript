@@ -14,6 +14,6 @@
     "nuxt": "^3.15.0"
   },
   "dependencies": {
-    "dynamsoft-barcode-reader-bundle": "11.6.3200"
+    "dynamsoft-barcode-reader-bundle": "11.6.5000"
   }
 }
