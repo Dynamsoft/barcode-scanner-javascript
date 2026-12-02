@@ -37,9 +37,6 @@
   ],
   "BarcodeFormatSpecificationOptions": [
     {
-      "BarcodeFormatIds": [
-        "BF_QR_CODE"
-      ],
 			"EnableQRCodeModel1" : 1,
       "Name": "FS_0"
     }
